@@ -64,6 +64,7 @@ jobs:
           repository: ${{ env.GITOPS_REPO }}
           token: ${{ secrets.GITOPS_PAT }}
           path: gitops
+          persist-credentials: false
 
       - name: Update image tag
         run: |
